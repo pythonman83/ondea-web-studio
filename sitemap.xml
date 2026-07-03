@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Ondea Web Studio — sitemap.xml
+  Site à page unique (SPA) : les ancres sont listées à titre indicatif.
+  Google n'indexe pas nativement les fragments (#), mais les inclure
+  documente la structure sémantique du site sans nuire au crawl.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+                            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/0.9">
+
+  <!-- Page d'accueil (URL canonique) -->
+  <url>
+    <loc>https://ondea-web-studio.netlify.app/</loc>
+    <lastmod>2026-07-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ondea-web-studio.netlify.app/og-cover.jpg</image:loc>
+      <image:title>Ondea Studio — signature or sur obsidienne</image:title>
+      <image:caption>Agence web et mobile artisanale à Draguignan</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Sections de la SPA (à titre indicatif) -->
+  <url>
+    <loc>https://ondea-web-studio.netlify.app/#apropos</loc>
+    <lastmod>2026-07-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://ondea-web-studio.netlify.app/#expertise</loc>
+    <lastmod>2026-07-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://ondea-web-studio.netlify.app/#realisations</loc>
+    <lastmod>2026-07-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://ondea-web-studio.netlify.app/#tarification</loc>
+    <lastmod>2026-07-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://ondea-web-studio.netlify.app/#contact</loc>
+    <lastmod>2026-07-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+</urlset>
